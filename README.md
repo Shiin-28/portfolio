@@ -4,7 +4,7 @@
 
 [![Portfolio preview](https://seankenlydelapena.vercel.app/opengraph-image)](https://seankenlydelapena.vercel.app)
 
-Personal portfolio of an AI-driven web developer and UI/UX designer, and 4th-year BS Computer Science (Software Engineering) student at FEU Tech. A cyberpunk-themed single-page site that showcases my projects, skills, experience, and certifications.
+Personal portfolio of a web developer, UI/UX designer and QA tester, and 4th-year BS Computer Science (Software Engineering) student at FEU Tech. A cyberpunk-themed single-page site that showcases my projects, skills, experience, and certifications.
 
 ## Highlights
 

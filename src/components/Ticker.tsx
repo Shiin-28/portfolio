@@ -1,6 +1,6 @@
 const items = [
   "Open to front-end & QA internships",
-  "AI-driven web developer",
+  "Web developer",
   "UI/UX designer",
   "QA tester",
   "Next.js · TypeScript · Supabase",
